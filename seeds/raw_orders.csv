@@ -1,0 +1,6 @@
+order_id,customer_id,order_date,status,amount
+1001,1,2023-05-01,completed,120.50
+1002,2,2023-05-03,completed,80.00
+1003,2,2023-05-05,cancelled,0.00
+1004,3,2023-05-06,completed,240.00
+1005,4,2023-05-11,completed,60.00

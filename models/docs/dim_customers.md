@@ -1,0 +1,1 @@
+### dim_customers\nCustomer dimension with state and tenure used in retention/cohort views.\n

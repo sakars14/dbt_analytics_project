@@ -1,0 +1,1 @@
+### fct_orders\nOrder fact with GMV and item_count for daily performance dashboards.\n

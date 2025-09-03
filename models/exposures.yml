@@ -1,0 +1,14 @@
+
+version: 2
+exposures:
+  - name: executive_sales_dashboard
+    type: dashboard
+    maturity: medium
+    url: https://powerbi.microsoft.com/  # placeholder
+    description: Executive dashboard built on dim_customers and fct_orders
+    owners:
+      - name: Sakar Srivastava
+        email: srivastavasakar@gmail.com
+    depends_on:
+      - ref('dim_customers')
+      - ref('fct_orders')
